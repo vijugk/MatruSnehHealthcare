@@ -1,0 +1,6 @@
+{
+  "name": "Matru-Sneh Health",
+  "description": "A comprehensive healthcare pregnancy tracking app featuring kick counter, nutrition tracker, and AI assistant.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": []
+}
